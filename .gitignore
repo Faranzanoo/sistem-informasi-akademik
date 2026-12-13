@@ -1,0 +1,27 @@
+# Kredensial & konfigurasi lokal (JANGAN PERNAH di-commit)
+config.php
+.env
+.env.*
+!.env.example
+
+# Backup / dump database yang bisa berisi data asli
+backup*.sql
+*.dump
+*.sql.gz
+
+# Log & file sementara
+*.log
+*.tmp
+
+# Editor & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Hasil upload (jika nanti ada fitur upload)
+/uploads/
+
+# Hasil DESCRIBE skema (jangan di-commit)
+skema*.txt

@@ -1,0 +1,7 @@
+# Normalisasi line ending (Windows CRLF -> LF di repository)
+* text=auto
+*.php  text eol=lf
+*.sql  text eol=lf
+*.css  text eol=lf
+*.js   text eol=lf
+*.md   text eol=lf
